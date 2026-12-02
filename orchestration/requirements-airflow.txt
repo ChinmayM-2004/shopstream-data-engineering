@@ -1,0 +1,7 @@
+
+pyspark==4.3.0
+boto3
+pandas
+pyarrow
+python-dotenv
+mysql-connector-python

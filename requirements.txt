@@ -1,0 +1,20 @@
+# Data generation and ingestion
+Faker==40.54.0
+boto3==1.44.4
+python-dotenv==1.2.4
+
+# Data processing
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+pyspark==4.3.0
+
+# Kafka streaming
+kafka-python==3.0.13
+
+# MySQL warehouse
+mysql-connector-python==26.10.0
+
+# Dashboard and visualization
+streamlit==1.68.0
+plotly==7.2.0
