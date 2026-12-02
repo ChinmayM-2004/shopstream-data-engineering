@@ -170,7 +170,7 @@ The following software is required:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/ChinmayM-2004/shopstream-data-engineering>
 cd shopstream
 ```
 
